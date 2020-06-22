@@ -1,0 +1,5 @@
+Welcome to the ink-language wiki!
+
+Ink-Language is a general purpose language wich will be a little hard to
+Learn but I think that is fine since it is going to be compiled wich means
+that it will be faster than Python.
